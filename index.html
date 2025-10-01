@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+  <title>Mini Site - Conversor de Moedas</title>
+</head>
+<body>
+    <div class="conteiner">        
+     
+      <h1>Conversor de Moeda</h1>
+
+
+        <form id="converteform">
+            <div class="dinheiro">
+                <div class="input">
+                    <label for="amount"></label>
+                    <input type="number" id="amount" placeholder="digite o valor" step="0.1" min="0" required>
+                </div>
+
+                <div class="select">
+                    <label for="moeda"></label>
+                    <select id="moeda" required>
+                        <option value="USD" selected>USD - Dólar</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="BRL">BRL - Real</option>
+                        <option value="GBP">GBP - Libra</option>
+                        <option value="JPY">JPY - Iene</option>
+                        <option value="CAD">CAD - Dólar Canadense</option>
+                        <option value="AUD">AUD - Dólar Australiano</option>
+                        <option value="CHF">CHF - Franco Suíço</option>
+                        <option value="CNY">CNY - Yuan</option>
+                        <option value="ARS">ARS - Peso Argentino</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="dinheiro">
+                <div class="input">
+                    <label for="converte"></label>
+                    <input type="text" readonly id="converte" placeholder="valor convertido">
+                </div>
+
+                <div class="select">
+                    <label for="moedaConvertida"></label>
+                    <select id="moedaConvertida" required>
+                        <option value="USD">USD - Dólar</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="BRL" selected>BRL - Real</option>
+                        <option value="GBP">GBP - Libra</option>
+                        <option value="JPY">JPY - Iene</option>
+                        <option value="CAD">CAD - Dólar Canadense</option>
+                        <option value="AUD">AUD - Dólar Australiano</option>
+                        <option value="CHF">CHF - Franco Suíço</option>
+                        <option value="CNY">CNY - Yuan</option>
+                        <option value="ARS">ARS - Peso Argentino</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit" class="convertebtn" id="convertBtn">🤑Converter Moeda</button>
+        </form>
+
+        <div class="carregando">
+            <div class="spinner">
+                <p>BUSCANDO</p>
+            </div>
+        </div>
+
+        <div class="result"></div>
+        <div class="erro"></div>
+
+        <div class="info">
+            <p>🏃‍♂️Taxas atualizadas em tempo real</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    
+  
+</body>
+</html>
